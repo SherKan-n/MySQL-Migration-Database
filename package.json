@@ -29,18 +29,18 @@
       "environment variables"
    ],
    "dependencies": {
-      "commander": "^14.0.2",
-      "dayjs": "^1.11.19",
-      "mysql2": "^3.16.0"
+      "commander": "^15.1.0",
+      "dayjs": "^1.11.23",
+      "mysql2": "^3.27.0"
    },
    "devDependencies": {
-      "@types/node": "^20.19.27",
-      "typescript": "^5.9.3"
+      "@types/node": "^22.20.8",
+      "typescript": "^7.1.2"
    },
    "author": "SherKan",
    "license": "SEE LICENSE IN LICENSE.md",
    "engines": {
-      "node": ">=18.0.0"
+      "node": ">=22.12.0"
    },
    "files": [
       "index.js",

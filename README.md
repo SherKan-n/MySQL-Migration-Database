@@ -6,7 +6,7 @@
 
 [![npm version](https://img.shields.io/npm/v/mysql-migration.svg?style=flat-square)](https://www.npmjs.com/package/mysql-migration)&nbsp;&nbsp;
 [![License](https://img.shields.io/badge/license-Custom-blue.svg?style=flat-square)](LICENSE.md)&nbsp;&nbsp;
-[![Node.js](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg?style=flat-square)](https://nodejs.org/)
+[![Node.js](https://img.shields.io/badge/node-%3E%3D22.12-brightgreen.svg?style=flat-square)](https://nodejs.org/)
 
 </div>
 
@@ -24,7 +24,7 @@
 
 ## 📋 Prerequisites
 
-- **Node.js** v18 or later.
+- **Node.js** v22.12 or later.
 - **MySQL** instance reachable from where you run the CLI.
 - A project workspace where you can store migration files and configuration.
 
